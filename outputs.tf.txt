@@ -1,0 +1,7 @@
+output "name" {
+  value = "Tejaswi Konda"
+}
+
+output "position_title" {
+  value = "Senior DevOps Engineer"
+}
